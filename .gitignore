@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.venv/
+.idea/workspace.xml
+.idea/shelf/
+.DS_Store
+
+.wrangler/
+evidence/gui/

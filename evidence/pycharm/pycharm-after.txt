@@ -1,0 +1,23 @@
+##teamcity[enteredTheMatrix timestamp='2026-12-12T20:03:29.822']
+##teamcity[testCount timestamp='2026-12-12T20:03:29.833' count='4']
+##teamcity[testSuiteStarted timestamp='2026-12-12T20:03:29.834' locationHint='python<[project]>://tests' name='tests' nodeId='1' parentNodeId='0']
+##teamcity[testSuiteStarted timestamp='2026-12-12T20:03:29.834' locationHint='python<[project]>://tests.test_handoff' name='test_handoff' nodeId='2' parentNodeId='1']
+##teamcity[testSuiteStarted timestamp='2026-12-12T20:03:29.834' locationHint='python<[project]>://tests.test_handoff.TailTests' name='TailTests' nodeId='3' parentNodeId='2']
+##teamcity[testStarted timestamp='2026-12-12T20:03:29.834' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_every_tail_matches_two_calls' name='test_every_tail_matches_two_calls' nodeId='4' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:03:29.834' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_every_tail_matches_two_calls' name='test_every_tail_matches_two_calls' nodeId='4' parentNodeId='3']
+##teamcity[testStarted timestamp='2026-12-12T20:03:29.834' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_incomplete_pair_is_rejected' name='test_incomplete_pair_is_rejected' nodeId='5' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:03:29.835' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_incomplete_pair_is_rejected' name='test_incomplete_pair_is_rejected' nodeId='5' parentNodeId='3']
+##teamcity[testStarted timestamp='2026-12-12T20:03:29.835' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_no_shared_call_position_within_a_pair' name='test_no_shared_call_position_within_a_pair' nodeId='6' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:03:29.835' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_no_shared_call_position_within_a_pair' name='test_no_shared_call_position_within_a_pair' nodeId='6' parentNodeId='3']
+##teamcity[testStarted timestamp='2026-12-12T20:03:29.835' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_shared_opening_position_is_rejected' name='test_shared_opening_position_is_rejected' nodeId='7' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:03:29.835' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_shared_opening_position_is_rejected' name='test_shared_opening_position_is_rejected' nodeId='7' parentNodeId='3']
+
+
+Ran 4 tests in 0.001s
+
+OK
+##teamcity[testSuiteFinished timestamp='2026-12-12T20:03:29.835' name='tests.test_handoff.TailTests' nodeId='3' parentNodeId='2']
+##teamcity[testSuiteFinished timestamp='2026-12-12T20:03:29.835' name='tests.test_handoff' nodeId='2' parentNodeId='1']
+##teamcity[testSuiteFinished timestamp='2026-12-12T20:03:29.835' name='tests' nodeId='1' parentNodeId='0']
+Launching unittests with arguments python -m unittest tests.test_handoff in [project]
+

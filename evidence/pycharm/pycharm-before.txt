@@ -1,0 +1,26 @@
+##teamcity[enteredTheMatrix timestamp='2026-12-12T20:02:18.058']
+##teamcity[testCount timestamp='2026-12-12T20:02:18.070' count='4']
+##teamcity[testSuiteStarted timestamp='2026-12-12T20:02:18.071' locationHint='python<[project]>://tests' name='tests' nodeId='1' parentNodeId='0']
+##teamcity[testSuiteStarted timestamp='2026-12-12T20:02:18.071' locationHint='python<[project]>://tests.test_handoff' name='test_handoff' nodeId='2' parentNodeId='1']
+##teamcity[testSuiteStarted timestamp='2026-12-12T20:02:18.071' locationHint='python<[project]>://tests.test_handoff.TailTests' name='TailTests' nodeId='3' parentNodeId='2']
+##teamcity[testStarted timestamp='2026-12-12T20:02:18.072' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_every_tail_matches_two_calls' name='test_every_tail_matches_two_calls' nodeId='4' parentNodeId='3']
+##teamcity[testFailed timestamp='2026-12-12T20:02:18.076' actual='|[2, 2, 2, 2|]' details='Traceback (most recent call last):|n  File "[project]/tests/test_handoff.py", line 13, in test_every_tail_matches_two_calls|n    self.assertEqual(sorted(map(len, pairs.values())), |[2, 2, 2, 2|])|nAssertionError: Lists differ: |[1, 1, 1, 1, 1, 1, 2|] != |[2, 2, 2, 2|]|n|nFirst differing element 0:|n1|n2|n|nFirst list contains 3 additional elements.|nFirst extra element 4:|n1|n|n- |[1, 1, 1, 1, 1, 1, 2|]|n+ |[2, 2, 2, 2|]|n' expected='|[1, 1, 1, 1, 1, 1, 2|]' locationHint='python<[project]>://tests.test_handoff.TailTests.test_every_tail_matches_two_calls' message='|n|[2, 2, 2, 2|] != |[1, 1, 1, 1, 1, 1, 2|]|n' name='test_every_tail_matches_two_calls' nodeId='4' parentNodeId='3' type='comparisonFailure']
+##teamcity[testFinished timestamp='2026-12-12T20:02:18.076' duration='5' locationHint='python<[project]>://tests.test_handoff.TailTests.test_every_tail_matches_two_calls' name='test_every_tail_matches_two_calls' nodeId='4' parentNodeId='3']
+##teamcity[testStarted timestamp='2026-12-12T20:02:18.077' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_incomplete_pair_is_rejected' name='test_incomplete_pair_is_rejected' nodeId='5' parentNodeId='3']
+##teamcity[testFailed timestamp='2026-12-12T20:02:18.077' details='Traceback (most recent call last):|n  File "[project]/tests/test_handoff.py", line 25, in test_incomplete_pair_is_rejected|n    with self.assertRaisesRegex(ValueError, "pair"):|n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^|nAssertionError: ValueError not raised|n' locationHint='python<[project]>://tests.test_handoff.TailTests.test_incomplete_pair_is_rejected' message='Failure' name='test_incomplete_pair_is_rejected' nodeId='5' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:02:18.077' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_incomplete_pair_is_rejected' name='test_incomplete_pair_is_rejected' nodeId='5' parentNodeId='3']
+##teamcity[testStarted timestamp='2026-12-12T20:02:18.077' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_no_shared_call_position_within_a_pair' name='test_no_shared_call_position_within_a_pair' nodeId='6' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:02:18.077' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_no_shared_call_position_within_a_pair' name='test_no_shared_call_position_within_a_pair' nodeId='6' parentNodeId='3']
+##teamcity[testStarted timestamp='2026-12-12T20:02:18.077' captureStandardOutput='true' locationHint='python<[project]>://tests.test_handoff.TailTests.test_shared_opening_position_is_rejected' name='test_shared_opening_position_is_rejected' nodeId='7' parentNodeId='3']
+##teamcity[testFailed timestamp='2026-12-12T20:02:18.078' details='Traceback (most recent call last):|n  File "[project]/tests/test_handoff.py", line 29, in test_shared_opening_position_is_rejected|n    with self.assertRaisesRegex(ValueError, "position"):|n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^|nAssertionError: ValueError not raised|n' locationHint='python<[project]>://tests.test_handoff.TailTests.test_shared_opening_position_is_rejected' message='Failure' name='test_shared_opening_position_is_rejected' nodeId='7' parentNodeId='3']
+##teamcity[testFinished timestamp='2026-12-12T20:02:18.078' duration='0' locationHint='python<[project]>://tests.test_handoff.TailTests.test_shared_opening_position_is_rejected' name='test_shared_opening_position_is_rejected' nodeId='7' parentNodeId='3']
+
+
+Ran 4 tests in 0.008s
+
+FAILED (failures=3)
+##teamcity[testSuiteFinished timestamp='2026-12-12T20:02:18.078' name='tests.test_handoff.TailTests' nodeId='3' parentNodeId='2']
+##teamcity[testSuiteFinished timestamp='2026-12-12T20:02:18.078' name='tests.test_handoff' nodeId='2' parentNodeId='1']
+##teamcity[testSuiteFinished timestamp='2026-12-12T20:02:18.078' name='tests' nodeId='1' parentNodeId='0']
+Launching unittests with arguments python -m unittest tests.test_handoff in [project]
+
