@@ -43,8 +43,10 @@ Browser QA is optional. In a separate environment with a browser, install `pytho
 
 ## Development evidence and rights
 
-[Compiler change](evidence/pycharm/deck-change.patch) ? [Before](evidence/pycharm/pycharm-before.txt) ? [After](evidence/pycharm/pycharm-after.txt) ? [Build and helper fingerprint](evidence/pycharm/pycharm-build.json).
+[Compiler change](evidence/pycharm/deck-change.patch) | [Before](evidence/pycharm/pycharm-before.txt) | [After](evidence/pycharm/pycharm-after.txt) | [Build and helper fingerprint](evidence/pycharm/pycharm-build.json).
 
-The PyCharm Community 2024.3.5 bundled unittest helper was invoked from a terminal for four compiler checks before and after the paired-ending redesign. This is not a claim of a completed desktop IDE session or of contest eligibility. Reproduce inside PyCharm by selecting a Python interpreter, choosing unittest and running tests/test_handoff.py from the project root. See [JetBrains testing documentation](https://www.jetbrains.com/help/pycharm/testing-frameworks.html) and the [official challenge rules](https://cloud9.devpost.com/rules).
+PyCharm Community 2024.3.5 was used to test the paired-ending compiler. An independent Windows replay fed the old deck and the release deck to the same four handoff tests. Three failed on the old deck. All four passed on the release. A full headless PyCharm instance also opened the project and ran the Booth inspection profile against the tests. This run exposed a project setup issue: the original module root included the parent folder. The checked-in module now points at the project root. [Windows verification](evidence/pycharm/windows-verification.json).
+
+To repeat the four checks in PyCharm, open this folder, select a Python interpreter and run **Verify Twin Tails**. **Build Signal Weave deck** regenerates the static game. [PyCharm test documentation](https://www.jetbrains.com/help/pycharm/testing-frameworks.html).
 
 See LICENSE for the MIT terms for this game source. Original game visuals and synthesized tones. No borrowed game art, GRID dataset, sponsor assets or trademark endorsement. Development and drafting used AI assistance.

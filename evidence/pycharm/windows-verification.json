@@ -1,0 +1,29 @@
+{
+  "ide": "PyCharm",
+  "version": "2024.3.5",
+  "build": "243.26053.29",
+  "platform": "Windows",
+  "inspection": {
+    "profile": ".idea/inspectionProfiles/Booth.xml",
+    "directory": "tests",
+    "status": "completed",
+    "mode": "headless"
+  },
+  "target": "tests.test_handoff",
+  "helper_sha256": "f4d09501d3780d762eda282f52309aedf1259793ff5e7fcf4000dd9c44b9b23d",
+  "baseline_source": "archived pre-Twin-Tails deck, commit a0cf7180374170ec83afd63e07020af18723ad83",
+  "baseline": {
+    "ran": 4,
+    "passed": 1,
+    "failed_tests": [
+      "test_every_tail_matches_two_calls",
+      "test_incomplete_pair_is_rejected",
+      "test_shared_opening_position_is_rejected"
+    ]
+  },
+  "release": {
+    "ran": 4,
+    "passed": 4,
+    "failed_tests": []
+  }
+}
