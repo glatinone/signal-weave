@@ -22,7 +22,9 @@ class DeckTests(unittest.TestCase):
         b = ('sun','peak','ripple','peak','sun')
         with self.assertRaisesRegex(ValueError,'prefix'): compile_routes({'a':a,'b':b})
     def test_committed_data(self):
-        s=(Path(__file__).resolve().parents[1]/'src'/'routes.js').read_text()
+        data = (Path(__file__).resolve().parents[1] / 'src' / 'routes.js').read_bytes()
+        self.assertNotIn(b'\r\n', data, 'Serve the same deck bytes on every platform')
+        s = data.decode('utf-8')
         self.assertEqual(json.loads(s.split(' = ',1)[1].strip().removesuffix(';')),compile_routes(CARDS))
 
 if __name__=='__main__': unittest.main()

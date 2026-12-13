@@ -25,5 +25,11 @@
     "ran": 4,
     "passed": 4,
     "failed_tests": []
+  },
+  "static_build": {
+    "test": "tests.test_routes.DeckTests.test_committed_data",
+    "windows_before": "failed: generated CRLF bytes",
+    "windows_after": "passed: generated LF bytes",
+    "deployed_deck_sha256": "bb1470ffbaaeacba0c5543e33ebf4d76ff8aa54a9739aefad85595cd89e94206"
   }
 }

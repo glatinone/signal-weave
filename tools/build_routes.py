@@ -48,7 +48,7 @@ def main():
     dest = Path(__file__).resolve().parents[1] / "src" / "routes.js"
     data = json.dumps(compile_routes(CARDS), separators=(",", ":"))
     dest.write_text("/* Generated locally by tools/build_routes.py. */\n"
-                    "window.BOOTH_ROUTES = " + data + ";\n", encoding="utf-8")
+                    "window.BOOTH_ROUTES = " + data + ";\n", encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
